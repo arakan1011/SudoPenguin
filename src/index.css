@@ -1,0 +1,148 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-terminal-bg text-gray-100 font-sans antialiased;
+    background-color: #0a0a0a;
+  }
+}
+
+@layer utilities {
+  .code-window {
+    background: #1a1a1a;
+    border: 1px solid #2a2a2a;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.5);
+  }
+  
+  .code-header {
+    background: #252525;
+    padding: 12px 16px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    border-bottom: 1px solid #2a2a2a;
+  }
+  
+  .code-dot {
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+  }
+  
+  .code-content {
+    padding: 24px;
+    font-family: 'Fira Code', 'JetBrains Mono', monospace;
+    font-size: 14px;
+    line-height: 1.8;
+    overflow-x: auto;
+  }
+  
+  .syntax-keyword {
+    color: #c792ea;
+  }
+  
+  .syntax-string {
+    color: #c3e88d;
+  }
+  
+  .syntax-comment {
+    color: #546e7a;
+    font-style: italic;
+  }
+  
+  .syntax-function {
+    color: #82aaff;
+  }
+  
+  .syntax-variable {
+    color: #ffcb6b;
+  }
+  
+  .syntax-number {
+    color: #f78c6c;
+  }
+  
+  .terminal-box {
+    background: #1a1a1a;
+    border: 1px solid #2a2a2a;
+    border-radius: 6px;
+    padding: 16px 20px;
+    font-family: 'Fira Code', 'JetBrains Mono', monospace;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+  }
+  
+  .terminal-prompt {
+    color: #00ff41;
+  }
+  
+  .glow-green {
+    box-shadow: 0 0 20px rgba(0, 255, 65, 0.3);
+  }
+  
+  .glow-blue {
+    box-shadow: 0 0 20px rgba(59, 130, 246, 0.3);
+  }
+  
+  .penguin-icon {
+    width: 32px;
+    height: 32px;
+    background: linear-gradient(135deg, #00ff41 0%, #3b82f6 100%);
+    border-radius: 4px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 20px;
+  }
+  
+  .locked-content {
+    filter: blur(8px);
+    user-select: none;
+    pointer-events: none;
+    opacity: 0.4;
+  }
+  
+  /* Wallet Button Styling */
+  .wallet-button-wrapper {
+    display: inline-block;
+  }
+  
+  .wallet-adapter-button {
+    background-color: #0a0a0a !important;
+    border: 1px solid #00ff41 !important;
+    color: #00ff41 !important;
+    font-family: 'Fira Code', 'JetBrains Mono', monospace !important;
+    font-weight: 600 !important;
+    padding: 8px 24px !important;
+    border-radius: 6px !important;
+    transition: all 0.2s !important;
+  }
+  
+  .wallet-adapter-button:hover {
+    background-color: #00ff41 !important;
+    color: #0a0a0a !important;
+    box-shadow: 0 0 20px rgba(0, 255, 65, 0.3) !important;
+  }
+  
+  .wallet-adapter-button:not([disabled]):hover {
+    background-color: #00ff41 !important;
+    color: #0a0a0a !important;
+  }
+  
+  .wallet-adapter-button[disabled] {
+    opacity: 0.5 !important;
+    cursor: not-allowed !important;
+  }
+  
+  .wallet-adapter-button-start-icon,
+  .wallet-adapter-button-end-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+}
