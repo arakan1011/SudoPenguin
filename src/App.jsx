@@ -728,13 +728,6 @@ function App() {
               <p className="text-gray-300 text-lg leading-relaxed mb-6">
                 {getContext()}
               </p>
-              {selectedChapter === 'detecting-mints' && (
-                <div className="bg-gradient-to-r from-matrix-green/10 to-neon-blue/10 border border-matrix-green/30 rounded-lg p-6 mb-6">
-                  <p className="text-matrix-green font-semibold text-center">
-                    This is how we find gems. To see how to automatically BUY them, unlock Chapter 3.
-                  </p>
-                </div>
-              )}
               <div className="code-window">
                 <div className="code-header">
                   <div className="flex gap-2">
@@ -752,6 +745,26 @@ function App() {
                   </pre>
                 </div>
               </div>
+              {selectedChapter === 'detecting-mints' && (
+                <div className="border border-matrix-green bg-matrix-green/10 rounded-lg p-6 mt-6">
+                  <p className="text-matrix-green font-semibold text-center mb-4">
+                    🐧 Now you can SEE the new coins. But can you buy them fast enough? Unlock Chapter 3 to get the Auto-Buy / Sniper Logic.
+                  </p>
+                  <div className="flex justify-center gap-4">
+                    <a
+                      href="https://pump.fun"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="inline-flex items-center gap-2 bg-matrix-green/20 border border-matrix-green text-matrix-green px-6 py-3 rounded-md font-semibold hover:bg-matrix-green/30 transition-colors font-mono"
+                    >
+                      Get $SUDO to Unlock
+                    </a>
+                    <div className="wallet-button-wrapper">
+                      <WalletButton />
+                    </div>
+                  </div>
+                </div>
+              )}
             </div>
           )
         }
@@ -1187,7 +1200,7 @@ function App() {
                   GitHub
                 </a>
                 <div className="wallet-button-wrapper">
-                  <WalletMultiButton />
+                  <WalletButton />
                 </div>
               </div>
             </div>
